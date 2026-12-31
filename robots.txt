@@ -1,0 +1,8 @@
+# robots.txt для сайту «Зерно і Форма»
+# Дозволяємо індексацію всіх основних розділів сайту
+
+User-agent: *
+Allow: /
+Disallow: /backups/
+
+Sitemap: https://pyshinku.github.io/zerno-i-forma/sitemap.xml

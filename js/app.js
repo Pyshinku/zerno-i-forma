@@ -770,7 +770,7 @@
      9. Active Navigation Link Tracking on Scroll
      ======================================================================== */
   function initScrollSpy() {
-    const sections = ['about', 'catalog', 'contacts']
+    const sections = ['about', 'catalog', 'journal', 'contacts']
       .map((id) => document.getElementById(id))
       .filter(Boolean);
 
