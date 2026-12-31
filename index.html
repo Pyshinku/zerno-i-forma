@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="uk" id="top">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Зерно і Форма — спешелті-кава свіжого обсмаження та мінімалістичні аксесуари для альтернативного заварювання у Запоріжжі та з доставкою по Україні.">
+  <title>Зерно і Форма — Спешелті-кава та аксесуари для заварювання</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Перейти до основного вмісту</a>
+
+  <!-- Header & Sticky Frosted Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="#top" aria-label="Зерно і Форма — на початок сторінки">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M10 2v2" />
+            <path d="M14 2v2" />
+            <path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1" />
+            <path d="M6 2v2" />
+          </svg>
+        </span>
+        <span class="brand-name">Зерно і Форма</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основна навігація">
+        <ul class="nav-list">
+          <li><a class="nav-link is-active" href="#about" data-nav-link="about">Про нас</a></li>
+          <li><a class="nav-link" href="#catalog" data-nav-link="catalog">Каталог</a></li>
+          <li><a class="nav-link" href="#contacts" data-nav-link="contacts">Контакти</a></li>
+        </ul>
+      </nav>
+
+      <button
+        type="button"
+        class="cart-trigger"
+        id="cart-open-btn"
+        aria-label="Відкрити кошик"
+        aria-controls="cart-drawer"
+        aria-expanded="false"
+      >
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+          <path d="M3 6h18" />
+          <path d="M16 10a4 4 0 0 1-8 0" />
+        </svg>
+        <span class="cart-trigger-label">Кошик</span>
+        <span class="cart-badge" id="cart-badge" aria-live="polite" aria-atomic="true">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero / About Section -->
+    <section class="section hero-section" id="about" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-copy">
+          <p class="eyebrow">Спешелті-обсмаження · Запоріжжя</p>
+          <h1 class="hero-title" id="hero-heading">
+            Спешелті-кава та мінімалістичні аксесуари для заварювання
+          </h1>
+          <p class="hero-subtitle">
+            Обсмажуємо зерно щотижня, добираємо посуд з увагою до кожної деталі та допомагаємо розкрити справжній смак кави вдома.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#catalog">
+              <span>Переглянути каталог</span>
+              <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+            <a class="btn btn-ghost" href="#contacts">Контакти та кав’ярня</a>
+          </div>
+        </div>
+
+        <figure class="hero-media">
+          <img
+            src="assets/images/hero.jpg"
+            alt="Кав’ярня та брют-бар Зерно і Форма"
+            width="2720"
+            height="1530"
+            fetchpriority="high"
+            decoding="async"
+          >
+        </figure>
+
+        <!-- 3 Advantage Cards -->
+        <div class="advantages-grid" aria-label="Наші переваги">
+          <article class="advantage-card">
+            <div class="advantage-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z" />
+              </svg>
+            </div>
+            <h3 class="advantage-title">Свіже обсмаження щотижня</h3>
+            <p class="advantage-text">Ефіопія, Колумбія, індивідуальні профайли.</p>
+          </article>
+
+          <article class="advantage-card">
+            <div class="advantage-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
+              </svg>
+            </div>
+            <h3 class="advantage-title">Професійне заварювання</h3>
+            <p class="advantage-text">V60, чайники, термостійкий посуд.</p>
+          </article>
+
+          <article class="advantage-card">
+            <div class="advantage-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2" />
+                <path d="M15 18H9" />
+                <path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14" />
+                <circle cx="17" cy="18" r="2" />
+                <circle cx="7" cy="18" r="2" />
+              </svg>
+            </div>
+            <h3 class="advantage-title">Швидка доставка</h3>
+            <p class="advantage-text">Відправка в день замовлення по всій Україні.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Catalog Section -->
+    <section class="section catalog-section" id="catalog" aria-labelledby="catalog-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Колекція</p>
+            <h2 class="section-title" id="catalog-heading">Каталог продукції</h2>
+          </div>
+          <p class="catalog-counter" id="catalog-counter" aria-live="polite"></p>
+        </div>
+
+        <div class="catalog-controls">
+          <div class="filter-tabs" role="group" aria-label="Фільтр за категорією">
+            <button type="button" class="filter-btn is-active" data-category="Усі" aria-pressed="true">Усі</button>
+            <button type="button" class="filter-btn" data-category="Кава" aria-pressed="false">Кава</button>
+            <button type="button" class="filter-btn" data-category="Заварювання" aria-pressed="false">Заварювання</button>
+            <button type="button" class="filter-btn" data-category="Посуд" aria-pressed="false">Посуд</button>
+          </div>
+
+          <div class="search-field">
+            <label class="visually-hidden" for="catalog-search">Пошук за назвою або описом</label>
+            <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+            <input
+              type="search"
+              id="catalog-search"
+              class="search-input"
+              placeholder="Пошук за назвою або описом..."
+              autocomplete="off"
+              spellcheck="false"
+            >
+            <button
+              type="button"
+              class="search-clear"
+              id="search-clear-btn"
+              aria-label="Очистити пошук"
+              hidden
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 6 6 18" />
+                <path d="m6 6 12 12" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="products-grid" id="products-grid"></div>
+
+        <!-- Empty State -->
+        <div class="empty-state" id="catalog-empty" hidden>
+          <div class="empty-state-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+              <path d="M8 11h6" />
+            </svg>
+          </div>
+          <h3 class="empty-state-title">За вашим запитом нічого не знайдено</h3>
+          <p class="empty-state-text">Спробуйте змінити ключове слово або повернутися до повного каталогу.</p>
+          <button type="button" class="btn btn-secondary" id="reset-filters-btn">Скинути фільтри</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacts Section -->
+    <section class="section contacts-section" id="contacts" aria-labelledby="contacts-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Зв’язок</p>
+            <h2 class="section-title" id="contacts-heading">Контакти</h2>
+          </div>
+        </div>
+
+        <div class="contacts-grid">
+          <!-- Left Column: Contact Details -->
+          <div class="contact-card">
+            <h3 class="card-heading">Кав’ярня та обсмажувальний цех</h3>
+            <p class="contact-lead">
+              Завітайте на фільтр-каву, заберіть замовлення самовивозом або проконсультуйтеся щодо вибору зерна й аксесуарів.
+            </p>
+
+            <ul class="contact-list">
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">Адреса</span>
+                  <span class="contact-value">м. Запоріжжя, пр. Соборний, 148</span>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">Телефон</span>
+                  <a class="contact-value contact-link" href="tel:+380612148025">+38 (061) 214-80-25</a>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="16" x="2" y="4" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">Email</span>
+                  <a class="contact-value contact-link" href="mailto:hello@zernoforma.ua">hello@zernoforma.ua</a>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10" />
+                    <polyline points="12 6 12 12 16 14" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">Графік роботи</span>
+                  <span class="contact-value">Пн–Пт: 09:00–19:00, Сб–Нд: 10:00–18:00</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Right Column: Interactive Feedback Form -->
+          <div class="contact-card">
+            <h3 class="card-heading">Напишіть нам</h3>
+            <p class="contact-lead">Маєте запитання щодо обсмаження чи доставки? Відповімо протягом робочого дня.</p>
+
+            <form class="app-form" id="contact-form" novalidate>
+              <div class="form-field">
+                <label class="form-label" for="contact-name">Ім’я</label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  class="form-input"
+                  required
+                  minlength="2"
+                  autocomplete="name"
+                  placeholder="Наприклад, Олена Коваленко"
+                  aria-invalid="false"
+                  data-error="contact-name-error"
+                >
+                <p class="field-error" id="contact-name-error" hidden></p>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="contact-email">Email</label>
+                <span class="field-hint" id="contact-email-hint">Формат: name@example.com</span>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  class="form-input"
+                  required
+                  autocomplete="email"
+                  placeholder="olena@example.com"
+                  aria-describedby="contact-email-hint"
+                  aria-invalid="false"
+                  data-error="contact-email-error"
+                >
+                <p class="field-error" id="contact-email-error" hidden></p>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="contact-message">Повідомлення</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  class="form-input form-textarea"
+                  rows="4"
+                  required
+                  minlength="10"
+                  placeholder="Поділіться запитанням або побажаннями щодо замовлення..."
+                  aria-invalid="false"
+                  data-error="contact-message-error"
+                ></textarea>
+                <p class="field-error" id="contact-message-error" hidden></p>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">Надіслати</button>
+
+              <div class="form-result" id="contact-result" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© 2026 Зерно і Форма · Виконав: Лаврик Даниїл Володимирович, група 25/25</p>
+    </div>
+  </footer>
+
+  <!-- Cart Backdrop -->
+  <div class="cart-backdrop" id="cart-backdrop" hidden></div>
+
+  <!-- Shopping Cart Drawer -->
+  <aside
+    class="cart-drawer"
+    id="cart-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="cart-drawer-title"
+    aria-hidden="true"
+    tabindex="-1"
+  >
+    <div class="cart-drawer-header">
+      <h2 class="cart-drawer-title" id="cart-drawer-title">Кошик</h2>
+      <button type="button" class="icon-btn" id="cart-close-btn" aria-label="Закрити кошик">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18" />
+          <path d="m6 6 12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="cart-drawer-body" id="cart-drawer-body">
+      <!-- Empty Cart View -->
+      <div class="cart-empty" id="cart-empty">
+        <div class="cart-empty-icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+            <path d="M3 6h18" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+        </div>
+        <h3 class="cart-empty-title">Кошик порожній</h3>
+        <p class="cart-empty-text">Додайте свіжообсмажену каву або аксесуари з каталогу.</p>
+        <button type="button" class="btn btn-secondary" id="cart-go-catalog-btn">Перейти до каталогу</button>
+      </div>
+
+      <!-- Order Confirmation View (XSS-safe DOM populated) -->
+      <div class="order-success" id="order-success" role="status" aria-live="polite" hidden></div>
+
+      <!-- Active Cart Items & Checkout -->
+      <div class="cart-content" id="cart-content" hidden>
+        <ul class="cart-items-list" id="cart-items-list"></ul>
+
+        <div class="cart-summary">
+          <div class="cart-total-row">
+            <span class="cart-total-label">Разом до сплати</span>
+            <strong class="cart-total-value" id="cart-total-value">0 ₴</strong>
+          </div>
+          <button type="button" class="btn-link-danger" id="cart-clear-btn">Очистити кошик</button>
+        </div>
+
+        <form class="app-form checkout-form" id="checkout-form" novalidate>
+          <h3 class="checkout-heading">Оформлення замовлення</h3>
+
+          <div class="form-field">
+            <label class="form-label" for="checkout-name">Ім’я та прізвище</label>
+            <input
+              type="text"
+              id="checkout-name"
+              name="fullName"
+              class="form-input"
+              required
+              minlength="2"
+              autocomplete="name"
+              placeholder="Даниїл Лаврик"
+              aria-invalid="false"
+              data-error="checkout-name-error"
+            >
+            <p class="field-error" id="checkout-name-error" hidden></p>
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="checkout-phone">Телефон</label>
+            <span class="field-hint" id="checkout-phone-hint">Формат: +38 (0XX) XXX-XX-XX або 0XX XXX-XX-XX</span>
+            <input
+              type="tel"
+              id="checkout-phone"
+              name="phone"
+              class="form-input"
+              required
+              autocomplete="tel"
+              placeholder="+38 (067) 123-45-67"
+              aria-describedby="checkout-phone-hint"
+              aria-invalid="false"
+              data-error="checkout-phone-error"
+            >
+            <p class="field-error" id="checkout-phone-error" hidden></p>
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="checkout-email">Email</label>
+            <span class="field-hint" id="checkout-email-hint">Формат: name@example.com</span>
+            <input
+              type="email"
+              id="checkout-email"
+              name="email"
+              class="form-input"
+              required
+              autocomplete="email"
+              placeholder="you@example.com"
+              aria-describedby="checkout-email-hint"
+              aria-invalid="false"
+              data-error="checkout-email-error"
+            >
+            <p class="field-error" id="checkout-email-error" hidden></p>
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="checkout-address">Адреса доставки</label>
+            <input
+              type="text"
+              id="checkout-address"
+              name="address"
+              class="form-input"
+              required
+              minlength="5"
+              autocomplete="street-address"
+              placeholder="м. Запоріжжя, відділення Нової Пошти №12"
+              aria-invalid="false"
+              data-error="checkout-address-error"
+            >
+            <p class="field-error" id="checkout-address-error" hidden></p>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Підтвердити замовлення</button>
+        </form>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Polite Screen-Reader Live Announcer -->
+  <div class="visually-hidden" id="sr-announcer" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
